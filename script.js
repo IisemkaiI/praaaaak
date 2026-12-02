@@ -1,7 +1,6 @@
 (function(){
   'use strict';
 
-  // --- 1. Генерация карточек товаров ---
   var data = [
     {title:'Молоко',image:'https://static.tildacdn.com/tila6339-6434-4363-b664-646131306330/photo.png',alt:'Чашка горячего кофе с молочной пеной',items:['Молоко для кофе — пример','Молоко классическое — пример','Молоко бариста — пример','Молоко безлактозное — пример']},
     {title:'Сливки',image:'https://static.tildacdn.com/tila6562-3463-4331-a662-646539366130/photo.png',alt:'Десерт тирамису со сливочным кремом',items:['Сливки для кофе — пример','Сливки классические — пример','Сливки высокой жирности — пример','Сливки порционные — пример']},
@@ -52,7 +51,6 @@
     });
   }
 
-  // --- 2. Обработка формы обратной связи ---
   var form = document.getElementById('leadForm');
   if (form) {
     form.addEventListener('submit', function(e) {
@@ -61,8 +59,7 @@
       
       btn.textContent = 'Отправка...';
       btn.disabled = true;
-
-      // Имитация отправки (задержка 1 секунда)
+      
       setTimeout(function() {
         form.innerHTML = 
           '<div style="text-align: center; padding: 40px 0;">' +
