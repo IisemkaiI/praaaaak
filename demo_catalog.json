@@ -1,0 +1,282 @@
+[
+  {
+    "model": "siteapp.product",
+    "pk": 1,
+    "fields": {
+      "category": "milk",
+      "title": "Молоко классическое 3,2%",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6339-6434-4363-b664-646131306330/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 1
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 2,
+    "fields": {
+      "category": "milk",
+      "title": "Молоко классическое 3,5%",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6339-6434-4363-b664-646131306330/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 2
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 3,
+    "fields": {
+      "category": "milk",
+      "title": "Молоко для кофе",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6339-6434-4363-b664-646131306330/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 3
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 4,
+    "fields": {
+      "category": "milk",
+      "title": "Молоко безлактозное",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6339-6434-4363-b664-646131306330/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 4
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 5,
+    "fields": {
+      "category": "milk",
+      "title": "Молоко для бариста",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6339-6434-4363-b664-646131306330/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 5
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 6,
+    "fields": {
+      "category": "cream",
+      "title": "Сливки 10%",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6562-3463-4331-a662-646539366130/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 1
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 7,
+    "fields": {
+      "category": "cream",
+      "title": "Сливки 20%",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6562-3463-4331-a662-646539366130/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 2
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 8,
+    "fields": {
+      "category": "cream",
+      "title": "Сливки 33%",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6562-3463-4331-a662-646539366130/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 3
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 9,
+    "fields": {
+      "category": "cream",
+      "title": "Сливки для кофе",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6562-3463-4331-a662-646539366130/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 4
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 10,
+    "fields": {
+      "category": "cream",
+      "title": "Сливки порционные",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6562-3463-4331-a662-646539366130/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 5
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 11,
+    "fields": {
+      "category": "syrup",
+      "title": "Сироп ванильный",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6335-6333-4136-a636-616632343332/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 1
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 12,
+    "fields": {
+      "category": "syrup",
+      "title": "Сироп карамельный",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6335-6333-4136-a636-616632343332/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 2
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 13,
+    "fields": {
+      "category": "syrup",
+      "title": "Сироп ореховый",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6335-6333-4136-a636-616632343332/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 3
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 14,
+    "fields": {
+      "category": "syrup",
+      "title": "Сироп ягодный",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6335-6333-4136-a636-616632343332/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 4
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 15,
+    "fields": {
+      "category": "syrup",
+      "title": "Сироп шоколадный",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6335-6333-4136-a636-616632343332/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 5
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 16,
+    "fields": {
+      "category": "plant",
+      "title": "Напиток овсяный",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6431-3637-4633-b630-616631636130/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 1
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 17,
+    "fields": {
+      "category": "plant",
+      "title": "Напиток миндальный",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6431-3637-4633-b630-616631636130/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 2
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 18,
+    "fields": {
+      "category": "plant",
+      "title": "Напиток соевый",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6431-3637-4633-b630-616631636130/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 3
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 19,
+    "fields": {
+      "category": "plant",
+      "title": "Напиток кокосовый",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6431-3637-4633-b630-616631636130/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 4
+    }
+  },
+  {
+    "model": "siteapp.product",
+    "pk": 20,
+    "fields": {
+      "category": "plant",
+      "title": "Напиток рисовый",
+      "brand": "Уточняется",
+      "volume": "Уточняется",
+      "image_url": "https://static.tildacdn.com/tila6431-3637-4633-b630-616631636130/photo.png",
+      "is_demo": true,
+      "is_active": true,
+      "sort_order": 5
+    }
+  }
+]
